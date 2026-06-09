@@ -1,0 +1,43 @@
+.REG-Container{
+    height:90vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:red;
+    flex-direction: column;
+
+}
+.REG-form{
+    color:rgb(233, 235, 225);
+    height: auto;
+    width: auto;
+    border:1px solid white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding:30px 50px;
+    
+
+}
+.REG-form label{
+    color:rgb(230, 226, 230);
+    font-size: larger;
+
+}
+.REG-form input{
+    color:rgb(125, 215, 164);
+    font-size: larger;
+    margin-bottom:15px;
+
+}
+.REG-form button{
+    width: 100%;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border-radius: 20px;
+}
+    

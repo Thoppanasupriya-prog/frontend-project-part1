@@ -1,0 +1,42 @@
+.LOG-Container{
+    height:90vh;
+    width: 100%;
+    background-color: rgb(96, 187, 117);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:rgb(224, 8, 177);
+    flex-direction: column;
+
+}
+.LOG-form{
+    color:rgb(17, 17, 16);
+    height: auto;
+    width: auto;
+    border:1px solid white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding:30px 50px;
+    
+
+}
+.LOG-form label{
+    color:rgb(230, 226, 230);
+    font-size: larger;
+
+}
+.LOG-form input{
+    color:rgb(2, 20, 10);
+    font-size: larger;
+    margin-bottom:15px;
+
+}
+.LOG-form button{
+    width: 100%;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border-radius: 20px;
+}
